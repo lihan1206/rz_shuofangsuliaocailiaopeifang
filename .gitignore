@@ -1,0 +1,10 @@
+/.idea/
+/.vscode/
+/.DS_Store
+/.env
+/.env.*
+/backend/target/
+/frontend/dist/
+/frontend/node_modules/
+/mysql-data/
+*.log
